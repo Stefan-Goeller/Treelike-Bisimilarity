@@ -2,6 +2,8 @@
 
 [Stefan Göller](mailto:stefan.goeller@uni-kassel.de) · [Anna Maiworm](mailto:anna.maiworm@uni-kassel.de)
 
+**Zenodo DOI** [10.5281/zenodo.25545435](https://doi.org/10.5281/zenodo.25545435)
+
 This repository contains the [LaTeX source](main.tex) of our paper on the
 complexity of deciding whether two states are bisimilar. We give a parallel
 algorithm for strong bisimilarity on graphs of bounded tree-width. Weak
